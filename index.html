@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rabbits Cut — AI Live Clipping &amp; Voice Narration Studio</title>
+  <meta name="description" content="Rabbits Cut turns live streams into vertical highlights with real-time AI voice narration, dynamic framing, and automated multi-channel publishing." />
+  <link rel="icon" type="image/png" href="./rabbits-cut-logo.png" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0d12;
+      --surface: #141821;
+      --surface-2: #1b202c;
+      --border: #262d3d;
+      --text: #f3f5f9;
+      --muted: #98a2b3;
+      --accent: #ff5b24;
+      --accent-soft: rgba(255, 91, 36, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 50% -10%, rgba(255, 91, 36, 0.16), transparent 45%), var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 64px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+    }
+    .brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(255, 91, 36, 0.35);
+      color: #ffb299;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .hero {
+      text-align: center;
+      max-width: 740px;
+      margin: 0 auto 56px;
+    }
+    .hero h1 {
+      font-size: clamp(2.1rem, 5vw, 3.3rem);
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin: 18px 0 16px;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.08rem;
+      margin: 0 auto;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 56px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    .partners {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .partners-copy small {
+      display: block;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      font-size: 0.74rem;
+      margin-bottom: 6px;
+    }
+    .partners-copy h2 {
+      margin: 0 0 4px;
+      font-size: 1.15rem;
+    }
+    .partners-copy p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .cartesia-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .cartesia-badge:hover {
+      border-color: #ffffff55;
+      transform: translateY(-1px);
+    }
+    .cartesia-badge strong {
+      display: block;
+      font-size: 1rem;
+      letter-spacing: -0.01em;
+    }
+    .cartesia-badge span {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 48px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="./rabbits-cut-logo.png" alt="Rabbits Cut logo" />
+        <span>Rabbits Cut</span>
+      </div>
+      <span class="pill">Private Beta</span>
+    </header>
+
+    <section class="hero">
+      <span class="pill">AI Live Clipping &amp; Real-Time Voice Studio</span>
+      <h1>Turn live streams into ready-to-publish vertical clips automatically.</h1>
+      <p>
+        Rabbits Cut monitors live broadcasts, scores peak moments, generates dynamic 9:16 framing,
+        synthesizes real-time voice narration, and schedules multi-channel publishing.
+      </p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Live Highlight Detection</h3>
+        <p>Continuous stream capture and multi-signal AI scoring to surface the highest-retention moments automatically.</p>
+      </div>
+      <div class="card">
+        <h3>Real-Time Voice Narration</h3>
+        <p>Natural Portuguese voice intros powered by real-time speech synthesis for high-retention vertical storytelling.</p>
+      </div>
+      <div class="card">
+        <h3>Automated Multi-Channel Queue</h3>
+        <p>Smart scheduling across YouTube Shorts, Instagram Reels, and TikTok with quota and timing awareness.</p>
+      </div>
+    </section>
+
+    <section class="partners" aria-label="Technology Partners">
+      <div class="partners-copy">
+        <small>Technology Partner</small>
+        <h2>Backed by Cartesia Startups</h2>
+        <p>Rabbits Cut is a recipient of the Cartesia Startups Grant Program for real-time voice AI.</p>
+      </div>
+      <a class="cartesia-badge" href="https://cartesia.ai/" target="_blank" rel="noopener noreferrer">
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#10131A" stroke="#3B4254"/>
+          <path d="M21.5 11.2C19.9 9.7 17.8 9 15.6 9C11.4 9 8.2 12 8.2 16C8.2 20 11.4 23 15.6 23C17.9 23 20 22.2 21.5 20.7" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="22.5" cy="16" r="2.2" fill="#FF5B24"/>
+        </svg>
+        <div>
+          <strong>Cartesia Startups</strong>
+          <span>Real-Time Voice AI · cartesia.ai</span>
+        </div>
+      </a>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Rabbits Cut · Built with Cartesia</p>
+    </footer>
+  </div>
+</body>
+</html>
